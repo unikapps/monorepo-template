@@ -1,0 +1,27 @@
+{
+  "name": "@<%= org %>/web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port <%= webPort %>",
+    "build": "next build",
+    "start": "next start --port <%= webPort %>",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@<%= org %>/api-client-ts": "workspace:*",
+    "next": "^16.2.1",
+    "next-auth": "5.0.0-beta.30",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.1",
+    "typescript": "^5.7.3"
+  }
+}

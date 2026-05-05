@@ -1,0 +1,34 @@
+{
+  "name": "@<%= org %>/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "openapi": "tsx src/scripts/emit-openapi.ts"
+  },
+  "dependencies": {
+    "@<%= org %>/db": "workspace:*",
+    "@hono/node-server": "^1.13.7",
+    "@hono/zod-openapi": "^0.18.3",
+    "@prisma/client": "^6.19.2",
+    "@sentry/node": "^10.49.0",
+    "bcryptjs": "^3.0.3",
+    "hono": "^4.12.14",
+    "jose": "^5.9.6",
+    "nodemailer": "^8.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/nodemailer": "^7.0.11",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.2.4"
+  }
+}

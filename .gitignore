@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.turbo/
+.next/
+*.log
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.tsbuildinfo
+coverage/
+.vscode/
+.idea/
+
+# Build outputs
+apps/api/dist/
+apps/web/.next/
+packages/*/dist/
+
+# SQLite
+*.db
+*.db-journal
+
+# OpenAPI generated
+packages/openapi/openapi.json
+packages/api-client-ts/src/schema.d.ts

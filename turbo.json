@@ -1,0 +1,33 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".next/**", "!.next/cache/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"]
+    },
+    "test": {
+      "dependsOn": ["^build"]
+    },
+    "lint": {},
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "openapi": {
+      "outputs": ["../../packages/openapi/openapi.json"]
+    },
+    "generate": {
+      "outputs": ["src/schema.d.ts"]
+    },
+    "clean": {
+      "cache": false
+    },
+    "//#check": {},
+    "//#check:fix": {
+      "cache": false
+    }
+  }
+}
